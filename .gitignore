@@ -155,3 +155,25 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Private portfolio source material; published derivatives live in public/projects
+/source/**/*.pdf
+/tmp/
+/.DS_Store
+**/.DS_Store
+/test-results/
+/playwright-report/
+
+# Source/reference PDFs and deployment or editor state remain local
+*.pdf
+*.PDF
+/.vercel/
+/.codex/
+/.agents/
+/.aws/
+/.vscode/
+/.idea/
+*.pem
+*.key
+*.p12
+*.pfx

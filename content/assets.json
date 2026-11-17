@@ -1,0 +1,258 @@
+[
+  {
+    "path": "/projects/clucid/hero.webp",
+    "page": 19,
+    "crop": [
+      550,
+      125,
+      1920,
+      1030
+    ],
+    "width": 2055,
+    "height": 1357
+  },
+  {
+    "path": "/projects/clucid/cover.webp",
+    "page": 19,
+    "derivedFrom": "/projects/clucid/hero.webp",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "path": "/projects/clucid/research.webp",
+    "page": 20,
+    "crop": [
+      600,
+      80,
+      1840,
+      1000
+    ],
+    "width": 1860,
+    "height": 1380
+  },
+  {
+    "path": "/projects/clucid/experience.webp",
+    "page": 21,
+    "crop": [
+      0,
+      100,
+      1920,
+      900
+    ],
+    "width": 2400,
+    "height": 1000
+  },
+  {
+    "path": "/projects/clucid/search.webp",
+    "page": 22,
+    "crop": [
+      70,
+      0,
+      1840,
+      900
+    ],
+    "width": 2400,
+    "height": 1220
+  },
+  {
+    "path": "/projects/clucid/growth.webp",
+    "page": 23,
+    "crop": [
+      680,
+      290,
+      1920,
+      1080
+    ],
+    "width": 1860,
+    "height": 1185
+  },
+  {
+    "path": "/projects/clucid/community.webp",
+    "page": 24,
+    "crop": [
+      70,
+      60,
+      1840,
+      910
+    ],
+    "width": 2400,
+    "height": 1153
+  },
+  {
+    "path": "/projects/plort/hero.webp",
+    "page": 25,
+    "crop": [
+      560,
+      150,
+      1870,
+      1030
+    ],
+    "width": 1965,
+    "height": 1320
+  },
+  {
+    "path": "/projects/plort/cover.webp",
+    "page": 25,
+    "derivedFrom": "/projects/plort/hero.webp",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "path": "/projects/plort/research.webp",
+    "page": 26,
+    "crop": [
+      600,
+      80,
+      1840,
+      1000
+    ],
+    "width": 1860,
+    "height": 1380
+  },
+  {
+    "path": "/projects/plort/interaction.webp",
+    "page": 27,
+    "crop": [
+      600,
+      65,
+      1840,
+      1000
+    ],
+    "width": 1860,
+    "height": 1402
+  },
+  {
+    "path": "/projects/plort/objects.webp",
+    "page": 28,
+    "crop": [
+      0,
+      150,
+      1920,
+      1080
+    ],
+    "width": 2400,
+    "height": 1163
+  },
+  {
+    "path": "/projects/plort/app.webp",
+    "page": 29,
+    "crop": [
+      550,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2055,
+    "height": 1620
+  },
+  {
+    "path": "/projects/plort/connected.webp",
+    "page": 30,
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "path": "/projects/plort/identity.webp",
+    "page": 31,
+    "crop": [
+      650,
+      80,
+      1840,
+      1000
+    ],
+    "width": 1785,
+    "height": 1380
+  },
+  {
+    "path": "/projects/planty/hero.webp",
+    "page": 32,
+    "crop": [
+      540,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2070,
+    "height": 1620
+  },
+  {
+    "path": "/projects/planty/cover.webp",
+    "page": 32,
+    "derivedFrom": "/projects/planty/hero.webp",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "path": "/projects/planty/strategy.webp",
+    "page": 33,
+    "crop": [
+      600,
+      80,
+      1840,
+      1000
+    ],
+    "width": 1860,
+    "height": 1380
+  },
+  {
+    "path": "/projects/planty/collateral.webp",
+    "page": 34,
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "path": "/projects/planty/packaging.webp",
+    "page": 35,
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "path": "/projects/planty/website.webp",
+    "page": 36,
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "path": "/projects/planty/signage.webp",
+    "page": 37,
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "path": "/about/jisu-an.webp",
+    "page": 2,
+    "width": 800,
+    "height": 800,
+    "method": "embedded original image"
+  }
+]
