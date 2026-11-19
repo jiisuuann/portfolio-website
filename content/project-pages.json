@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "clucid",
+    "pages": [
+      {
+        "src": "/projects/clucid/pages/page-19.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 19
+      },
+      {
+        "src": "/projects/clucid/pages/page-20.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 20
+      },
+      {
+        "src": "/projects/clucid/pages/page-21.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 21
+      },
+      {
+        "src": "/projects/clucid/pages/page-22.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 22
+      },
+      {
+        "src": "/projects/clucid/pages/page-23.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 23
+      },
+      {
+        "src": "/projects/clucid/pages/page-24.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 24
+      }
+    ]
+  },
+  {
+    "slug": "plort",
+    "pages": [
+      {
+        "src": "/projects/plort/pages/page-25.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 25
+      },
+      {
+        "src": "/projects/plort/pages/page-26.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 26
+      },
+      {
+        "src": "/projects/plort/pages/page-27.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 27
+      },
+      {
+        "src": "/projects/plort/pages/page-28.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 28
+      },
+      {
+        "src": "/projects/plort/pages/page-29.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 29
+      },
+      {
+        "src": "/projects/plort/pages/page-30.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 30
+      },
+      {
+        "src": "/projects/plort/pages/page-31.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 31
+      }
+    ]
+  },
+  {
+    "slug": "planty",
+    "pages": [
+      {
+        "src": "/projects/planty/pages/page-32.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 32
+      },
+      {
+        "src": "/projects/planty/pages/page-33.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 33
+      },
+      {
+        "src": "/projects/planty/pages/page-34.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 34
+      },
+      {
+        "src": "/projects/planty/pages/page-35.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 35
+      },
+      {
+        "src": "/projects/planty/pages/page-36.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 36
+      },
+      {
+        "src": "/projects/planty/pages/page-37.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 37
+      }
+    ]
+  }
+]

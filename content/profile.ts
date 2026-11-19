@@ -17,31 +17,3 @@ export const profile = {
     { label: "Naver Blog", href: "https://blog.naver.com/studio_lean" },
   ],
 };
-
-// Editorial groupings of the documented work, not additional projects or services.
-export const disciplines = [
-  {
-    id: "strategy",
-    number: "01",
-    title: "Strategy & research",
-    description:
-      "Framing problems through market research, user insights, and a clear direction.",
-    detail: "Research · Market analysis · UX analysis",
-  },
-  {
-    id: "product",
-    number: "02",
-    title: "Product & experience",
-    description:
-      "Connecting people, products, and services through thoughtful interactions.",
-    detail: "Product strategy · UX/UI · Experience design",
-  },
-  {
-    id: "brand",
-    number: "03",
-    title: "Brand & identity",
-    description:
-      "Translating a brand’s core idea into a consistent visual and physical experience.",
-    detail: "Brand strategy · Identity · Brand experience",
-  },
-] as const;

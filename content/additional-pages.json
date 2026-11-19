@@ -1,0 +1,201 @@
+[
+  {
+    "slug": "custom-code",
+    "sourceFile": "Jisu An_Portfolio.pdf",
+    "sourceSha256": "cc68f01df47f4fde6ff299ea2b41f4e4126e13d7931f44969f606350f7624def",
+    "pages": [
+      {
+        "src": "/projects/custom-code/pages/page-38.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 38
+      },
+      {
+        "src": "/projects/custom-code/pages/page-39.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 39
+      },
+      {
+        "src": "/projects/custom-code/pages/page-40.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 40
+      },
+      {
+        "src": "/projects/custom-code/pages/page-41.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 41
+      }
+    ],
+    "previewSourcePages": []
+  },
+  {
+    "slug": "load",
+    "sourceFile": "Kia PBV.pdf",
+    "sourceSha256": "b405a0572018738d143f876d62f8c8d55edfee65d14b01689ae39bd0112b2166",
+    "pages": [
+      {
+        "src": "/projects/load/pages/page-02.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 2
+      },
+      {
+        "src": "/projects/load/pages/page-04.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 4
+      },
+      {
+        "src": "/projects/load/pages/page-05.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 5
+      },
+      {
+        "src": "/projects/load/pages/page-06.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 6
+      },
+      {
+        "src": "/projects/load/pages/page-07.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 7
+      },
+      {
+        "src": "/projects/load/pages/page-08.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 8
+      },
+      {
+        "src": "/projects/load/pages/page-09.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 9
+      },
+      {
+        "src": "/projects/load/pages/page-11.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 11
+      }
+    ],
+    "previewSourcePages": []
+  },
+  {
+    "slug": "the-watermelon",
+    "sourceFile": "Jisu An_Portfolio.pdf",
+    "sourceSha256": "cc68f01df47f4fde6ff299ea2b41f4e4126e13d7931f44969f606350f7624def",
+    "pages": [
+      {
+        "src": "/work/the-watermelon/pages/page-05.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 5
+      },
+      {
+        "src": "/work/the-watermelon/pages/page-06.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 6
+      },
+      {
+        "src": "/work/the-watermelon/pages/page-07.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 7
+      },
+      {
+        "src": "/work/the-watermelon/pages/page-08.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 8
+      },
+      {
+        "src": "/work/the-watermelon/pages/page-09.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 9
+      },
+      {
+        "src": "/work/the-watermelon/pages/page-10.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 10
+      },
+      {
+        "src": "/work/the-watermelon/pages/page-11.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 11
+      }
+    ],
+    "previewSourcePages": [
+      6,
+      9
+    ]
+  },
+  {
+    "slug": "jjeomnet",
+    "sourceFile": "Jisu An_Portfolio.pdf",
+    "sourceSha256": "cc68f01df47f4fde6ff299ea2b41f4e4126e13d7931f44969f606350f7624def",
+    "pages": [
+      {
+        "src": "/work/jjeomnet/pages/page-12.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 12
+      },
+      {
+        "src": "/work/jjeomnet/pages/page-13.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 13
+      },
+      {
+        "src": "/work/jjeomnet/pages/page-14.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 14
+      }
+    ],
+    "previewSourcePages": [
+      13,
+      14
+    ]
+  },
+  {
+    "slug": "9oormthon-univ",
+    "sourceFile": "Jisu An_Portfolio.pdf",
+    "sourceSha256": "cc68f01df47f4fde6ff299ea2b41f4e4126e13d7931f44969f606350f7624def",
+    "pages": [
+      {
+        "src": "/work/9oormthon-univ/pages/page-15.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 15
+      },
+      {
+        "src": "/work/9oormthon-univ/pages/page-16.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 16
+      },
+      {
+        "src": "/work/9oormthon-univ/pages/page-17.webp",
+        "width": 2880,
+        "height": 1620,
+        "sourcePage": 17
+      }
+    ],
+    "previewSourcePages": [
+      16,
+      17
+    ]
+  }
+]

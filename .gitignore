@@ -158,6 +158,7 @@ vite.config.ts.timestamp-*
 
 # Private portfolio source material; published derivatives live in public/projects
 /source/**/*.pdf
+/source/profile_image.jpg
 /tmp/
 /.DS_Store
 **/.DS_Store

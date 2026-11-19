@@ -1,15 +1,17 @@
-# Portfolio working agreement
+# Portfolio working agreement — Revision 02
 
-- Use Next.js App Router, TypeScript, Tailwind CSS, and reusable React components.
-- Read `docs/references/가이드.md` and visually review `docs/references/가이드.pdf` before changing the design.
-- Publish exactly three projects: Clucid (source pages 19–24), Plort (25–31), Planty (32–37). Do not invent facts, outcomes, dates, links, or clients. Planty is a fictional brand.
-- Keep project data in `content/projects.ts`, profile data in `content/profile.ts`, and design tokens in `app/globals.css`. Keep route components small so future Figma updates can change presentation independently.
-- Preserve original project artwork and identity. `docs/references/content-provenance.md` documents source pages and editorial decisions.
-- Keep original portfolio PDFs in ignored `source/`; never put source PDFs or design-reference imagery in `public/`. Published crops belong in `public/projects/`.
-- Use a font only with a verified redistribution license. The initial version uses system font fallbacks and has no remote font dependency.
-- Preserve keyboard navigation, visible focus, reduced motion, touch access, and native-cursor fallback.
-- After changes, run `npm run typecheck` and `npm run build`; verify affected routes at desktop and mobile widths.
-- Do not commit, push, or deploy without the user's approval.
+- Update the existing Next.js App Router / TypeScript / Tailwind site; preserve Git history.
+- Revision 02 (`docs/references/revision-02.md`) supersedes the initial guide where they differ. Do not invent visible text, slogans, categories, descriptions, counters, or achievements.
+- Exactly four navigation items: Home / Work / Articles / About. No filters or language switcher.
+- Exactly three projects: Clucid, Plort, Planty. Detail pages retain a custom editorial introduction above complete original PDF pages 19–24, 25–31, and 32–37, respectively. Titles align to the first shared grid column; original descriptions and verified metadata start at the second. Include a minimal return link to /work. Never crop, collage, rearrange, or replace pages silently. Preserve their aspect ratio and sequence.
+- Keep source PDFs private and ignored in `source/`. Only published image exports go in `public/projects/` for Projects and `public/work/` for Work. Preserve original covers and private source images. The approved profile image is source/profile_image.jpg; use its separate optimized WebP on Home and About.
+- Keep profile sections and articles in structured content files. Use the resume only for verified organization, role/degree, and dates. Never publish the private resume; publicResume stays null until a separate public-safe file is approved.
+- Typography uses the shared 0.8 scale with a 12px minimum; profile-list spacing uses the 0.6 scale. Preserve icon/button/image dimensions. Cursor diameter is 14px, centered at -7px offsets; do not change tracking or inversion.
+- Use public/fonts/FreesentationVF.ttf through next/font/local with its verified 100–800 weight range. Shared weight tokens: headings 600, navigation and project/article titles 550, body/secondary text 400; preserve the OFL notice and -0.03em tracking.
+- Use shared components and design tokens for future updates. Do not connect Figma or implement translations/dashboards now.
+- Preserve keyboard focus, touch, native-cursor fallbacks, reduced motion, and email-copy behavior.
+- Run npm run typecheck and npm run build; review changed views on desktop and mobile.
+- Do not commit, push, or deploy Revision 02 until the user approves it.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

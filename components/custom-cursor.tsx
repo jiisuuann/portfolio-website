@@ -1,11 +1,14 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 export function CustomCursor() {
   const dot = useRef<HTMLDivElement>(null);
   const [enabled, setEnabled] = useState(true);
+  const [portalTarget, setPortalTarget] = useState<HTMLElement | null>(null);
   useEffect(() => {
+    setPortalTarget(document.body);
     try {
       if (localStorage.getItem("portfolio-native-cursor") === "true")
         setEnabled(false);
@@ -35,6 +38,7 @@ export function CustomCursor() {
     }
     function key(event: KeyboardEvent) {
       if (event.key === "Tab" || event.key === "Escape") hide();
+      if (event.key === "Escape") setEnabled(false);
     }
     window.addEventListener("pointermove", move);
     window.addEventListener("blur", hide);
@@ -51,26 +55,12 @@ export function CustomCursor() {
       query.removeEventListener("change", hide);
     };
   }, [enabled]);
-  function toggle() {
-    const next = !enabled;
-    setEnabled(next);
-    try {
-      localStorage.setItem("portfolio-native-cursor", String(!next));
-    } catch {
-      /* Preference remains usable for this visit. */
-    }
-  }
-  return (
-    <>
-      <div ref={dot} className="custom-cursor" aria-hidden="true" />
-      <button
-        type="button"
-        className="cursor-toggle"
-        onClick={toggle}
-        aria-pressed={!enabled}
-      >
-        Standard cursor <span aria-hidden="true">{enabled ? "○" : "●"}</span>
-      </button>
-    </>
-  );
+  return portalTarget
+    ? createPortal(
+        <div className="cursor-layer" aria-hidden="true">
+          <div ref={dot} className="custom-cursor" />
+        </div>,
+        portalTarget,
+      )
+    : null;
 }

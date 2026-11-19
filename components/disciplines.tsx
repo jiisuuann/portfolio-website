@@ -1,23 +1,19 @@
-import { disciplines } from "@/content/profile";
 import { DisciplineIcon } from "./icons";
-
+const disciplines = [
+  { title: "Creative", graphic: "brand", slogan: "Shaping ideas into tangible experiences" },
+  { title: "Analytics", graphic: "product", slogan: "Turning signals into direction" },
+  { title: "Strategy", graphic: "strategy", slogan: "Connecting insight to action" },
+];
 export function Disciplines() {
   return (
     <section className="disciplines" aria-labelledby="disciplines-title">
-      <div className="section-heading">
-        <h2 id="disciplines-title">Across disciplines</h2>
-        <span className="muted">From understanding to expression</span>
-      </div>
+      <h2 id="disciplines-title">Across Disciplines</h2>
       <div className="shared-grid">
         {disciplines.map((item) => (
-          <article key={item.id} className="discipline">
-            <div className="discipline-graphic">
-              <span className="small-label">({item.number})</span>
-              <DisciplineIcon type={item.id} />
-            </div>
+          <article className="discipline" key={item.title}>
+            <DisciplineIcon type={item.graphic} />
             <h3>{item.title}</h3>
-            <p>{item.description}</p>
-            <span className="discipline-detail">{item.detail}</span>
+            <p>{item.slogan}</p>
           </article>
         ))}
       </div>

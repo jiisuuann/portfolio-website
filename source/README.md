@@ -1,5 +1,7 @@
 # Private source material
 
-`Jisu An_Portfolio.pdf` is the original, unmodified 42-page portfolio. It is intentionally ignored by Git. Keep it locally to reproduce the published assets with `scripts/extract_assets.py`.
+`Jisu An_Portfolio.pdf` is the original unchanged 42-page portfolio. `Jisu An_Resume.pdf` is the supplied one-page private resume. Both are ignored by Git and excluded from deployment uploads.
 
-Design guides are retained in `docs/references/`. Only the selected, published image derivatives in `public/projects/` and the portrait in `public/about/` are served by the website.
+Only the approved project page derivatives, preserved covers, and existing portrait are published. The resume is not public-safe or approved for download. Do not expose it automatically.
+
+Run `scripts/extract_assets.py` with pypdfium2 and Pillow to reproduce complete portfolio pages. See `docs/references/content-provenance.md` for source checksums and page mappings.

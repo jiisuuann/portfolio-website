@@ -74,8 +74,6 @@ export function EmailButton({
       {variant === "header" ? (
         <>
           <MailIcon className="size-4" />
-          <span>Email me</span>
-          <ArrowIcon className="size-3" />
         </>
       ) : (
         <>
@@ -95,7 +93,7 @@ export function ContactStatus() {
         ? "Email copied to clipboard."
         : status === "manual"
           ? "Select the email address above to copy it."
-          : "Get in touch by email."}
+          : ""}
     </p>
   );
 }

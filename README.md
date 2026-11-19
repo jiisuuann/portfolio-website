@@ -1,17 +1,15 @@
-# Jisu An — Portfolio
+# Jisu An — Portfolio, Revision 02
 
-A minimal, responsive portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and reusable React components. Exactly three projects are included: **Clucid, Plort, and Planty**.
+Existing Next.js App Router site, updated locally. Uses TypeScript, Tailwind CSS, reusable components, and licensed local Freesentation fonts. No new deployment is authorized for this revision.
 
-## Local development
-
-Requires Node.js 20.9 or newer (Node 24 was used for the first version).
+## Preview
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open the Local URL printed in the terminal, normally [http://127.0.0.1:3000](http://127.0.0.1:3000).
+Open [http://127.0.0.1:3000](http://127.0.0.1:3000), or the Local URL printed by Next.js if that port is occupied.
 
 ```sh
 npm run typecheck
@@ -19,51 +17,47 @@ npm run build
 npm start
 ```
 
-The development and build scripts explicitly use Next.js’s supported Webpack bundler because Turbopack’s PostCSS subprocess could not bind its internal port in this desktop environment. The framework remains Next.js App Router. The lockfile pins the installed dependencies.
+The scripts retain Webpack because Turbopack's PostCSS subprocess could not bind its internal port in this desktop environment. Node 24 is used locally and in the existing Vercel project.
 
-## Pages and interactions
+## Routes
 
-- `/` — three-column desktop project index, two columns on tablet, one column on mobile.
-- `/?category=strategy`, `/?category=product`, `/?category=brand` — shareable category filters; browser history works normally.
-- `/about` — verified biography, portrait, email, and social links.
-- `/projects/clucid`, `/projects/plort`, `/projects/planty` — individual case studies with verified metadata and original artwork.
-- The header email button copies the email and opens About’s contact section. If clipboard access is unavailable, a selectable email remains available there.
-- Project previews use a subtle glass effect on hover and keyboard focus. Touch layouts show short descriptions without requiring hover.
-- The optional small desktop cursor inverts against the background. Keyboard navigation, touch, reduced motion, forced colors, and the footer’s Standard cursor toggle provide native-cursor fallbacks.
+- `/`: original introductory message, Education, Work Experience, Selected Work, Across Disciplines.
+- `/work`: exactly Clucid, Plort, Planty. No category filters or visible tags.
+- `/articles`: exactly the user-approved Genesis article, with a clickable external row.
+- `/about`: original introduction and portrait, Education, Work Experience, Leadership, Resume, Contact.
+- `/projects/clucid`: full original PDF pages 19–24.
+- `/projects/plort`: full original PDF pages 25–31.
+- `/projects/planty`: full original PDF pages 32–37.
 
-## Structure
+The shared email icon copies the verified address and opens About. Keyboard focus exposes project previews. The small desktop cursor has native fallback for keyboard, touch, reduced motion, forced colors, and Escape. The footer contains only the email address.
 
-```text
-app/                  Routes, metadata, global tokens and responsive styles
-components/           Shared navigation, project cards, images, contact, footer
-content/              Typed project/profile data and image provenance manifest
-public/projects/      Published WebP derivatives for the three projects
-public/about/         Published portrait
-docs/references/      Original design guides, provenance, verification notes
-source/               Original portfolio PDF (ignored by Git), source README
-scripts/              Reproducible asset extraction
-```
+## Content and maintenance
 
-## Content and design updates
+- `content/profile.ts`: existing portfolio biography and contact.
+- `content/education.ts`, `experience.ts`, `leadership.ts`: only resume-backed organization, role/degree, and dates.
+- `content/projects.ts`: project metadata, original overview text, multiple-tag data field (currently empty), and page collections.
+- `content/project-pages.json`: full-page source mapping, order, dimensions, and asset paths. Replace these data entries to use future project imagery without changing layout.
+- `content/articles.ts`: English title, original Korean title, category, year, original link, and reserved translation-link fields.
+- `content/site.ts`, `types.ts`: navigation, default locale, locale types, and nullable public-resume link. No language switcher or translations are implemented.
+- `components/profile-table.tsx`: reusable aligned profile rows.
+- `components/portfolio-pages.tsx`: full-width, uncropped page rendering with lazy loading after the first page.
+- `components/icons.tsx`: replaceable line graphics.
+- `app/globals.css`: shared typography, spacing, grid, and responsive tokens.
 
-Edit `content/projects.ts` and `content/profile.ts` for copy and metadata. The three discipline categories are editorial groupings of verified work. Planty is explicitly identified as a fictional brand. The original portfolio’s “present” date for Clucid is retained as supplied; no current project status was independently inferred.
+Freesentation VF (`public/fonts/FreesentationVF.ttf`, verified weight range 100–800) is loaded with `next/font/local`; default letter spacing is `-0.03em`. The original SIL OFL license is preserved in `public/fonts/Freesentation-OFL.txt`. No visitor requests to a remote font service are needed.
 
-Design tokens live at the top of `app/globals.css`, and all pages share the same grid. The wordmark, line graphics, and reusable components can be updated independently of content for future Figma-driven work. Figma is not connected.
+## Private documents
 
-The first version uses system fonts (Arial/Helvetica and Korean system fallbacks). No Freesentation font files with a redistribution license were supplied. Add a verified licensed local font and its license before changing the font stack; the guide requests `letter-spacing: -0.03em` for Freesentation.
+The original portfolio and resume remain unchanged in ignored `source/`. Design guides and the Articles reference are in `docs/references/`. No source PDF is served or committed. The resume available locally is private, not approved for public download: the Resume section has no link until `publicResume` is set to a separately approved public-safe PDF.
 
-The supplied Markdown embeds reference screenshot filenames that were not separate files in the repository. Their visual content was reviewed in the complete guide PDF. Reference-site branding and imagery are not served by this site.
+To reproduce all 19 full-page WebP images, install `pypdfium2` and `Pillow` in a Python environment and run `python scripts/extract_assets.py`. It validates the source checksum and 42-page count before rendering complete pages. Existing covers and portrait are preserved.
 
-## Source artwork
+See `docs/references/revision-02.md` for source verification, changes, limitations, and local checks. Figma remains unconfigured. Do not commit, push, or deploy without fresh approval for this revision.
 
-Design guides are in `docs/references/`. Keep `source/Jisu An_Portfolio.pdf` locally; `.gitignore` excludes source PDFs. Only published derivatives are served. See `docs/references/content-provenance.md` and `content/assets.json` for page-level mappings and crop coordinates.
+## Typography and spacing refinement
 
-To regenerate artwork (optional; not required to run or build):
+Current font sizes use a shared 80% scale and 12px minimum. Profile lists use 60% vertical spacing. The approved profile JPG is preserved privately and published as a separate optimized WebP shared by Home and About. The custom cursor is 14px in diameter, with its existing behavior preserved. See `docs/references/typography-spacing-refinement.md` for before/after measurements and screenshots.
 
-```sh
-python3 -m venv /tmp/portfolio-assets-venv
-/tmp/portfolio-assets-venv/bin/pip install pypdfium2 Pillow pypdf
-/tmp/portfolio-assets-venv/bin/python scripts/extract_assets.py
-```
+## Variable typography
 
-Production deployment uses Vercel. Private source PDFs and local deployment state are excluded from Git; source and reference documents are also excluded from Vercel uploads.
+Shared weight tokens in `app/globals.css` set headings to 600, navigation and project/article titles to 550, and body/secondary text to 400. The existing wordmark stays at 700. Font sizes, line heights, spacing, grids, and images are unchanged. See `docs/references/freesentation-vf.md`.

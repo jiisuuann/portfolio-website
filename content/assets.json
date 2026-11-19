@@ -1,94 +1,10 @@
 [
   {
-    "path": "/projects/clucid/hero.webp",
-    "page": 19,
-    "crop": [
-      550,
-      125,
-      1920,
-      1030
-    ],
-    "width": 2055,
-    "height": 1357
-  },
-  {
     "path": "/projects/clucid/cover.webp",
     "page": 19,
     "derivedFrom": "/projects/clucid/hero.webp",
     "width": 1200,
     "height": 900
-  },
-  {
-    "path": "/projects/clucid/research.webp",
-    "page": 20,
-    "crop": [
-      600,
-      80,
-      1840,
-      1000
-    ],
-    "width": 1860,
-    "height": 1380
-  },
-  {
-    "path": "/projects/clucid/experience.webp",
-    "page": 21,
-    "crop": [
-      0,
-      100,
-      1920,
-      900
-    ],
-    "width": 2400,
-    "height": 1000
-  },
-  {
-    "path": "/projects/clucid/search.webp",
-    "page": 22,
-    "crop": [
-      70,
-      0,
-      1840,
-      900
-    ],
-    "width": 2400,
-    "height": 1220
-  },
-  {
-    "path": "/projects/clucid/growth.webp",
-    "page": 23,
-    "crop": [
-      680,
-      290,
-      1920,
-      1080
-    ],
-    "width": 1860,
-    "height": 1185
-  },
-  {
-    "path": "/projects/clucid/community.webp",
-    "page": 24,
-    "crop": [
-      70,
-      60,
-      1840,
-      910
-    ],
-    "width": 2400,
-    "height": 1153
-  },
-  {
-    "path": "/projects/plort/hero.webp",
-    "page": 25,
-    "crop": [
-      560,
-      150,
-      1870,
-      1030
-    ],
-    "width": 1965,
-    "height": 1320
   },
   {
     "path": "/projects/plort/cover.webp",
@@ -98,90 +14,6 @@
     "height": 900
   },
   {
-    "path": "/projects/plort/research.webp",
-    "page": 26,
-    "crop": [
-      600,
-      80,
-      1840,
-      1000
-    ],
-    "width": 1860,
-    "height": 1380
-  },
-  {
-    "path": "/projects/plort/interaction.webp",
-    "page": 27,
-    "crop": [
-      600,
-      65,
-      1840,
-      1000
-    ],
-    "width": 1860,
-    "height": 1402
-  },
-  {
-    "path": "/projects/plort/objects.webp",
-    "page": 28,
-    "crop": [
-      0,
-      150,
-      1920,
-      1080
-    ],
-    "width": 2400,
-    "height": 1163
-  },
-  {
-    "path": "/projects/plort/app.webp",
-    "page": 29,
-    "crop": [
-      550,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2055,
-    "height": 1620
-  },
-  {
-    "path": "/projects/plort/connected.webp",
-    "page": 30,
-    "crop": [
-      0,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2400,
-    "height": 1350
-  },
-  {
-    "path": "/projects/plort/identity.webp",
-    "page": 31,
-    "crop": [
-      650,
-      80,
-      1840,
-      1000
-    ],
-    "width": 1785,
-    "height": 1380
-  },
-  {
-    "path": "/projects/planty/hero.webp",
-    "page": 32,
-    "crop": [
-      540,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2070,
-    "height": 1620
-  },
-  {
     "path": "/projects/planty/cover.webp",
     "page": 32,
     "derivedFrom": "/projects/planty/hero.webp",
@@ -189,70 +21,150 @@
     "height": 900
   },
   {
-    "path": "/projects/planty/strategy.webp",
-    "page": 33,
-    "crop": [
-      600,
-      80,
-      1840,
-      1000
-    ],
-    "width": 1860,
-    "height": 1380
-  },
-  {
-    "path": "/projects/planty/collateral.webp",
-    "page": 34,
-    "crop": [
-      0,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2400,
-    "height": 1350
-  },
-  {
-    "path": "/projects/planty/packaging.webp",
-    "page": 35,
-    "crop": [
-      0,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2400,
-    "height": 1350
-  },
-  {
-    "path": "/projects/planty/website.webp",
-    "page": 36,
-    "crop": [
-      0,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2400,
-    "height": 1350
-  },
-  {
-    "path": "/projects/planty/signage.webp",
-    "page": 37,
-    "crop": [
-      0,
-      0,
-      1920,
-      1080
-    ],
-    "width": 2400,
-    "height": 1350
-  },
-  {
     "path": "/about/jisu-an.webp",
     "page": 2,
     "width": 800,
     "height": 800,
     "method": "embedded original image"
+  },
+  {
+    "path": "/projects/clucid/pages/page-19.webp",
+    "page": 19,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/clucid/pages/page-20.webp",
+    "page": 20,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/clucid/pages/page-21.webp",
+    "page": 21,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/clucid/pages/page-22.webp",
+    "page": 22,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/clucid/pages/page-23.webp",
+    "page": 23,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/clucid/pages/page-24.webp",
+    "page": 24,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-25.webp",
+    "page": 25,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-26.webp",
+    "page": 26,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-27.webp",
+    "page": 27,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-28.webp",
+    "page": 28,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-29.webp",
+    "page": 29,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-30.webp",
+    "page": 30,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/plort/pages/page-31.webp",
+    "page": 31,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/planty/pages/page-32.webp",
+    "page": 32,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/planty/pages/page-33.webp",
+    "page": 33,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/planty/pages/page-34.webp",
+    "page": 34,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/planty/pages/page-35.webp",
+    "page": 35,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/planty/pages/page-36.webp",
+    "page": 36,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/projects/planty/pages/page-37.webp",
+    "page": 37,
+    "width": 2880,
+    "height": 1620,
+    "method": "full page, no crop"
+  },
+  {
+    "path": "/about/profile-image.webp",
+    "source": "source/profile_image.jpg",
+    "width": 1200,
+    "height": 1200,
+    "method": "proportional resize, WebP quality 88, no crop or effects"
   }
 ]

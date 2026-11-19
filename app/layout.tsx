@@ -1,34 +1,42 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
+import localFont from "next/font/local";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { ContactProvider } from "@/components/contact-provider";
+import { CustomCursor } from "@/components/custom-cursor";
+import { defaultLocale } from "@/content/site";
+import { profile } from "@/content/profile";
 import "./globals.css";
-
+const freesentation = localFont({
+  src: "../public/fonts/FreesentationVF.ttf",
+  // Verified against the font's embedded fvar/wght axis.
+  weight: "100 800",
+  style: "normal",
+  variable: "--font-freesentation",
+  display: "swap",
+});
 export const metadata: Metadata = {
-  title: {
-    default: "Jisu An — Research, Strategy & Design",
-    template: "%s — Jisu An",
-  },
-  description:
-    "Selected work by Jisu An across product strategy, experience design, and brand identity. Explore Clucid, Plort, and Planty.",
+  title: { default: "Jisu An", template: "%s — Jisu An" },
+  description: profile.introduction,
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html
+      lang={defaultLocale}
+      className={freesentation.variable}
+      data-scroll-behavior="smooth"
+    >
       <body>
         <ContactProvider>
           <a className="skip-link" href="#main">
             Skip to content
           </a>
-          <Suspense fallback={<Header fallback />}>
-            <Header />
-          </Suspense>
+          <Header />
           {children}
           <Footer />
+          <CustomCursor />
         </ContactProvider>
       </body>
     </html>
