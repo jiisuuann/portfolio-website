@@ -7,6 +7,7 @@ import { CustomCursor } from "@/components/custom-cursor";
 import { defaultLocale } from "@/content/site";
 import { profile } from "@/content/profile";
 import "./globals.css";
+import { Analytics } from "@/components/analytics";
 const freesentation = localFont({
   src: "../public/fonts/FreesentationVF.ttf",
   // Verified against the font's embedded fvar/wght axis.
@@ -37,6 +38,7 @@ export default function RootLayout({
           {children}
           <Footer />
           <CustomCursor />
+          <Analytics />
         </ContactProvider>
       </body>
     </html>
