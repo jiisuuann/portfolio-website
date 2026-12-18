@@ -518,6 +518,8 @@ button {
   align-items: start;
 }
 .project-introduction h1 {
+  min-width: 0;
+  overflow-wrap: anywhere;
   font-size: var(--font-size-profile-title);
   line-height: 1;
 }

@@ -18,9 +18,9 @@ export default function About() {
       <ProfileTable title="Education" entries={education} />
       <ProfileTable title="Work Experience" entries={experience} />
       <ProfileTable title="Leadership" entries={leadership} />
-      <section className="resume-section" aria-labelledby="resume-title">
-        <h2 id="resume-title">Resume</h2>
-        {publicResume && (
+      {publicResume && (
+        <section className="resume-section" aria-labelledby="resume-title">
+          <h2 id="resume-title">Resume</h2>
           <a
             href={publicResume.href}
             target="_blank"
@@ -29,8 +29,8 @@ export default function About() {
           >
             Resume
           </a>
-        )}
-      </section>
+        </section>
+      )}
       <section
         id="contact"
         className="contact-section"

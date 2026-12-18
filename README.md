@@ -1,15 +1,19 @@
-# Jisu An — Portfolio, Revision 02
+# Jisu An — Portfolio
 
-Existing Next.js App Router site, updated locally. Uses TypeScript, Tailwind CSS, reusable components, and licensed local Freesentation fonts. No new deployment is authorized for this revision.
+A responsive personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS and reusable React components.
 
-## Preview
+**Live website:** [jiisuuann-portfolio.vercel.app](https://jiisuuann-portfolio.vercel.app/)
+
+## Run locally
+
+Node.js 20.9 or newer is required. Install dependencies and start the development server:
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [http://127.0.0.1:3000](http://127.0.0.1:3000), or the Local URL printed by Next.js if that port is occupied.
+Open the local URL printed by Next.js (normally `http://127.0.0.1:3000`). Validate or run the production build:
 
 ```sh
 npm run typecheck
@@ -17,47 +21,36 @@ npm run build
 npm start
 ```
 
-The scripts retain Webpack because Turbopack's PostCSS subprocess could not bind its internal port in this desktop environment. Node 24 is used locally and in the existing Vercel project.
+## Portfolio pages
 
-## Routes
+| Route | Contents |
+| --- | --- |
+| `/` | Introduction, education, work experience, selected projects and disciplines |
+| `/projects` | Clucid, Plort, Planty, Custom;Code and LOAD |
+| `/projects/[slug]` | Five case studies with editorial metadata and original portfolio page exports |
+| `/work` | the.WATERMELON, JJeomNet and 9oormthonUNIV |
+| `/work/[slug]` | Three work case studies with individual roles and original work samples |
+| `/articles` | Ten English abstracts, expandable in place, with original Korean publication links |
+| `/about` | Shared introduction, education, experience, leadership and contact |
 
-- `/`: original introductory message, Education, Work Experience, Selected Work, Across Disciplines.
-- `/work`: exactly Clucid, Plort, Planty. No category filters or visible tags.
-- `/articles`: exactly the user-approved Genesis article, with a clickable external row.
-- `/about`: original introduction and portrait, Education, Work Experience, Leadership, Resume, Contact.
-- `/projects/clucid`: full original PDF pages 19–24.
-- `/projects/plort`: full original PDF pages 25–31.
-- `/projects/planty`: full original PDF pages 32–37.
+## Architecture and content
 
-The shared email icon copies the verified address and opens About. Keyboard focus exposes project previews. The small desktop cursor has native fallback for keyboard, touch, reduced motion, forced colors, and Escape. The footer contains only the email address.
+- `app/`: routes, layout, metadata and global styles.
+- `components/`: shared introduction, navigation, cards, work rows, detail layout, article accordion and contact controls.
+- `content/`: typed project, work, article and profile data. Page manifests record source page numbers and asset dimensions.
+- `public/projects/`, `public/work/`, `public/about/`: published image derivatives. Work previews are separate user-supplied PNGs.
+- `public/fonts/`: Freesentation VF, loaded with `next/font/local`, and the accompanying SIL Open Font License.
+- `docs/references/`: design decisions, provenance and iteration notes.
+- `scripts/`: optional asset extraction from private local originals. These are unnecessary for building the site.
 
-## Content and maintenance
+The design uses a responsive shared grid, scaled typography, restrained transitions, accessible navigation and a custom cursor with native fallbacks. The header email button copies the contact address and opens the contact section. Project and work page imagery retains its original composition and order.
 
-- `content/profile.ts`: existing portfolio biography and contact.
-- `content/education.ts`, `experience.ts`, `leadership.ts`: only resume-backed organization, role/degree, and dates.
-- `content/projects.ts`: project metadata, original overview text, multiple-tag data field (currently empty), and page collections.
-- `content/project-pages.json`: full-page source mapping, order, dimensions, and asset paths. Replace these data entries to use future project imagery without changing layout.
-- `content/articles.ts`: English title, original Korean title, category, year, original link, and reserved translation-link fields.
-- `content/site.ts`, `types.ts`: navigation, default locale, locale types, and nullable public-resume link. No language switcher or translations are implemented.
-- `components/profile-table.tsx`: reusable aligned profile rows.
-- `components/portfolio-pages.tsx`: full-width, uncropped page rendering with lazy loading after the first page.
-- `components/icons.tsx`: replaceable line graphics.
-- `app/globals.css`: shared typography, spacing, grid, and responsive tokens.
+## Deployment and analytics
 
-Freesentation VF (`public/fonts/FreesentationVF.ttf`, verified weight range 100–800) is loaded with `next/font/local`; default letter spacing is `-0.03em`. The original SIL OFL license is preserved in `public/fonts/Freesentation-OFL.txt`. No visitor requests to a remote font service are needed.
+The site is hosted on Vercel. Google Analytics 4 uses `NEXT_PUBLIC_GA_MEASUREMENT_ID` (see `.env.example`). The local regional-consent revision includes Privacy & Cookie Settings, event tracking and opt-in gating. Deployment of that revision is pending approval. See [analytics configuration and testing](docs/ANALYTICS.md) for details.
 
-## Private documents
+## Source materials and development process
 
-The original portfolio and resume remain unchanged in ignored `source/`. Design guides and the Articles reference are in `docs/references/`. No source PDF is served or committed. The resume available locally is private, not approved for public download: the Resume section has no link until `publicResume` is set to a separately approved public-safe PDF.
+The original portfolio and resume, Kia PBV PDF, guide PDF, original portrait and local credentials are private and excluded from the repository/deployment. Published work images remain accessible to website visitors. Third-party artwork, metrics and internal screenshots require appropriate publication clearance before expanding repository access. Source page provenance is documented in [content provenance](docs/references/content-provenance.md) and [content update notes](docs/references/content-page-update.md).
 
-To reproduce all 19 full-page WebP images, install `pypdfium2` and `Pillow` in a Python environment and run `python scripts/extract_assets.py`. It validates the source checksum and 42-page count before rendering complete pages. Existing covers and portrait are preserved.
-
-See `docs/references/revision-02.md` for source verification, changes, limitations, and local checks. Figma remains unconfigured. Do not commit, push, or deploy without fresh approval for this revision.
-
-## Typography and spacing refinement
-
-Current font sizes use a shared 80% scale and 12px minimum. Profile lists use 60% vertical spacing. The approved profile JPG is preserved privately and published as a separate optimized WebP shared by Home and About. The custom cursor is 14px in diameter, with its existing behavior preserved. See `docs/references/typography-spacing-refinement.md` for before/after measurements and screenshots.
-
-## Variable typography
-
-Shared weight tokens in `app/globals.css` set headings to 600, navigation and project/article titles to 550, and body/secondary text to 400. The existing wordmark stays at 700. Font sizes, line heights, spacing, grids, and images are unchanged. See `docs/references/freesentation-vf.md`.
+The [AI usage log](docs/AI_USAGE.md) records the verified AI-assisted development and review process. Git retains the original development commits.
